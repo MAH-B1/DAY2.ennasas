@@ -1,2 +1,2 @@
-# DAY2.ennasas
+# git-discovery
 working on cours
